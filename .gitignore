@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+sites/*
+!sites/.gitkeep
+samples/logos/*
+!samples/logos/.gitkeep
+samples/apify-exports/*
+!samples/apify-exports/.gitkeep
+*.log
+.DS_Store
